@@ -3,7 +3,9 @@
 ## O que tem no app
 - 365 devocionais (um por dia, com as festas de Maria nas datas certas; 29/02 usa o de 28/02)
 - Terço guiado com áudio (mistérios do dia automáticos, contador de contas, modo "rezar seguido")
-- Novena à Imaculada Conceição e Novena a Nossa Senhora das Graças (com pedido e progresso)
+- Novenas: Imaculada Conceição, Nossa Senhora das Graças e Nossa Senhora Desatadora dos Nós (novelo com nós que se desatam)
+- Evangelho do dia (referência buscada na internet + resumo da passagem)
+- Devoção dos Mil Jesus (3/maio e 14/set), com contador de 20 voltas de 50 contas
 - 5 orações com áudio: manhã, noite, filhos, família, saúde (+ orações do terço)
 - Caderno de intenções: pedidos, "rezei hoje", graça alcançada
 - Calendário de dias rezados, sequência de dias e festas marianas
@@ -23,7 +25,7 @@ Para cortar o acesso de alguém, apague a linha dela em `js/config.js` e publiqu
 4. Em 1–2 minutos o app fica em `https://SEU-USUARIO.github.io/devocional-com-maria/`.
 5. Abra no celular, digite o código e instale (Android: Chrome ⋮ → Instalar app; iPhone: Safari → Compartilhar → Adicionar à Tela de Início).
 
-Ao atualizar arquivos, mude `CACHE = 'com-maria-v1'` para `v2` em `sw.js` para os celulares baixarem a versão nova.
+Ao atualizar arquivos, mude o número em `CACHE = 'com-maria-v2'` (v3, v4…) em `sw.js` para os celulares baixarem a versão nova.
 
 ## Áudio
 Sem arquivos gravados, o app lê os textos com a voz em português do próprio celular (funciona offline na maioria dos aparelhos).
