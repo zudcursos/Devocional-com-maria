@@ -1,6 +1,6 @@
 /* Service worker: guarda o app no celular para funcionar sem internet.
    Ao publicar uma versão nova, mude o número abaixo. */
-const CACHE = 'com-maria-v2';
+const CACHE = 'com-maria-v3';
 const ARQUIVOS = ['./','index.html','css/app.css','js/config.js','js/oracoes.js','js/app.js','data/devocionais.json','data/evangelhos.json',
   'img/maria-gracas.jpg','img/maria-conceicao.jpg','icons/icon-192.png','icons/icon-180.png','icons/favicon.png','manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())); });
